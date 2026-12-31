@@ -1,6 +1,6 @@
 {
   "name": "lesalim",
-  "version": "1.0.0",
+  "version": "1.3.0",
   "description": "Лесалим — анонимный чат в формате Telegram Mini App",
   "main": "server.js",
   "scripts": {
